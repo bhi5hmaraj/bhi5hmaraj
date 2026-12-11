@@ -2,7 +2,7 @@
 
 I work on the AI engineering team at [Littlebird AI](https://littlebird.ai/), building the infrastructure behind its agents. Before that I spent five and a half years at Google, most recently on Gemini in Google Docs (Help me write, Refine). I studied theoretical computer science at [Chennai Mathematical Institute](https://www.cmi.ac.in/) and live in Bengaluru.
 
-I'm interested in systems that treat the user as the principal: AI that acts for you, closer to [Gwern's "guardian angel"](https://gwern.net/guardian-angel) than to a product that acts on you. I also care about AI safety, coordination, and how people keep their agency as AI reshapes power and the economy.
+I'm interested in systems that treat the user as the principal: AI that acts for you, closer to [Gwern's "guardian angel"](https://gwern.net/guardian-angel) than to a product that acts on you. I also care about [AI safety](https://www.bhishmaraj.org/writing/?tag=ai-safety), coordination, and how people keep their agency as AI reshapes power and the economy.
 
 I write at [bhishmaraj.org](https://www.bhishmaraj.org/), where each project below has a longer write-up.
 
