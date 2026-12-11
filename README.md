@@ -22,10 +22,7 @@ I write at [bhishmaraj.org](https://www.bhishmaraj.org/), where each project bel
 | **meld** | Run a team of coding agents on one task, and get back one tested change. | [repo](https://github.com/bhi5hmaraj/meld) · [write-up](https://www.bhishmaraj.org/projects/meld/) |
 | **AI risk demos** | Playable toy models of corrigibility: when does an agent learn to evade the people overseeing it? | [repo](https://github.com/bhi5hmaraj/ai-risk-demos) · [write-up](https://www.bhishmaraj.org/projects/ai-risk-demo/) |
 | **Warden's Dilemma** | A lab for the prisoner's dilemma: seat people, Claude and classic strategies at one table, and read every private deal they make. | [repo](https://github.com/bhi5hmaraj/warden_dilemma) · [write-up](https://www.bhishmaraj.org/projects/warden-dilemma/) |
-| **Rio** | A copilot that reads your AI chats alongside you and flags hallucinations, bias and missing nuance. | [repo](https://github.com/bhi5hmaraj/rio) · [write-up](https://www.bhishmaraj.org/projects/rio/) |
-| **Bandicoot** | Helps health workers decide which families to call first, so fewer children miss their vaccines. | [repo](https://github.com/bhi5hmaraj/bandicoot) · [write-up](https://www.bhishmaraj.org/projects/bandicoot/) |
 | **Egre** | Shared ground for groups to coordinate and trust each other, starting with money. | [repo](https://github.com/bhi5hmaraj/egre) · [write-up](https://www.bhishmaraj.org/projects/egre/) |
-| **Epistemic Experiments** | The site for a self-organised community for rational enquiry and action, including our alignment retreats in Ooty. | [repo](https://github.com/bhi5hmaraj/epistemic-experiments) |
 
 ### Elsewhere
 
